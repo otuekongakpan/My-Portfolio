@@ -5,14 +5,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeBtn = modal.querySelector('.close-btn');
 
   // Tool descriptions
-const toolDescriptions = {
-  "VS Code": "Visual Studio Code is a lightweight yet powerful code editor that supports multiple programming languages, extensions, and debugging tools, making development efficient and versatile.",
-  ".NET / C#": ".NET is a robust framework that allows developers to build cross-platform applications using C#. It provides a rich ecosystem for web, desktop, and cloud applications.",
-  "GitHub": "GitHub is a web-based platform for version control using Git. It enables collaboration, code sharing, project management, and continuous integration for developers.",
-  "AWS Console": "The AWS Management Console is a web interface for managing Amazon Web Services resources, including EC2, S3, Lambda, IAM, and other cloud services, enabling deployment and monitoring of cloud applications.",
-  "Node.js": "Node.js is a JavaScript runtime built on Chrome's V8 engine that allows developers to build scalable server-side applications using JavaScript, with a rich ecosystem of libraries and frameworks.",
-  "pg Admin": "pgAdmin is a popular open-source administration and development platform for PostgreSQL, providing a user-friendly interface for managing databases and executing SQL queries."
-};
+  const toolDescriptions = {
+    "VS Code": "Visual Studio Code is a lightweight yet powerful code editor that supports multiple programming languages, extensions, and integrated debugging tools for streamlined full-stack development.",
+    "Node.js": "Node.js and Express form a fast, scalable server-side JavaScript runtime and web framework used to build RESTful APIs, middleware pipelines, and full-stack MVC applications.",
+    "GitHub": "Git and GitHub provide distributed version control, branch management, and collaborative workflows for tracking code changes and deploying static sites via GitHub Pages.",
+    "pg Admin": "pgAdmin and MongoDB Compass/Atlas provide intuitive administration interfaces for designing schemas, running queries, and managing both relational (PostgreSQL) and NoSQL (MongoDB) databases.",
+    "AWS Console": "The AWS Management Console provides centralized cloud infrastructure management across EC2, S3, Lambda, RDS, IAM, and VPC for deploying and securing cloud applications.",
+    "Swagger": "Swagger (OpenAPI) and REST Clients enable interactive API documentation, schema validation, and endpoint testing to ensure reliable client-server integration.",
+    "Render": "Render is a cloud hosting platform used to deploy, manage, and scale production Node.js web services, APIs, and managed databases directly from GitHub repositories.",
+    ".NET / C#": ".NET and C# provide a strongly typed, object-oriented ecosystem for building structured, maintainable backend and cross-platform software applications."
+  };
 
   // Open modal
   const learnBtns = document.querySelectorAll('.learn-btn');
@@ -20,7 +22,7 @@ const toolDescriptions = {
     btn.addEventListener('click', () => {
       const tool = btn.dataset.tool;
       modalTitle.textContent = tool;
-      modalDesc.textContent = toolDescriptions[tool];
+      modalDesc.textContent = toolDescriptions[tool] || "Core development tool used in building and deploying software projects.";
       modal.classList.add('modal-show');
       document.body.style.overflow = 'hidden'; // lock scroll
     });
@@ -40,4 +42,3 @@ const toolDescriptions = {
     }
   });
 });
-
