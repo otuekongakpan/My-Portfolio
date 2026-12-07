@@ -1,195 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Otuekong Akpan | Portfolio</title>
-  <link rel="stylesheet" href="styles/style.css" />
-
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="Explore the portfolio of Otuekong Akpan, a Software Engineer, Web Developer, and Cloud Specialist. View projects, skills, and contact information." />
-  <meta name="keywords" content="Otuekong Akpan, Portfolio, Web Developer, Software Engineer, Cloud, AWS, Python, C#, Projects, GitHub" />
-  <meta name="author" content="Otuekong Akpan" />
-  <meta name="robots" content="index, follow" />
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:title" content="Otuekong Akpan | Portfolio" />
-  <meta property="og:description" content="Explore the portfolio of Otuekong Akpan, a Software Engineer, Web Developer, and Cloud Specialist." />
-  <meta property="og:image" content="https://otuekongakpan.github.io/My-Portfolio/images/favicon.svg" />
-  <meta property="og:url" content="https://otuekongakpan.github.io/My-Portfolio/" />
-  <meta property="og:type" content="website" />
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Otuekong Akpan | Portfolio" />
-  <meta name="twitter:description" content="Explore the portfolio of Otuekong Akpan, a Software Engineer, Web Developer, and Cloud Specialist." />
-  <meta name="twitter:image" content="https://otuekongakpan.github.io/My-Portfolio/images/favicon.svg"/>
-
-  <!-- Favicon -->
-  <link rel="icon" href="images/favicon.svg" type="image/x-icon" />
-
-  <!-- Theme color for mobile browsers -->
-  <meta name="theme-color" content="#2E3A59" />
-
-  <!-- Mobile Web App Settings -->
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Otuekong Akpan Portfolio" />
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Otuekong Akpan | Developer and Data Annotation Specialist</title>
+<meta name="description" content="Otuekong Akpan: web developer and data annotation specialist. Pick the role you are hiring for.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/style.css">
 </head>
-
 <body>
-  <header>
-    <h1>Otuekong Akpan</h1>
-    <p>Software Engineer | Web Developer | Cloud Specialist</p>
-  </header>
+<header class="top"><div class="wrap">
+  <span class="who">Otuekong Akpan</span>
+  <span class="open">Open to work</span>
+  <div class="seg" role="group" aria-label="Choose the role you are hiring for" data-mode="developer"><span class="thumb" aria-hidden="true"></span>
+    <button type="button" data-mode="developer" aria-pressed="true">Hiring a developer</button>
+    <button type="button" data-mode="annotation" aria-pressed="false">Hiring for annotation</button>
+  </div>
+</div></header>
 
-  <nav>
-    <div class="nav-container">
-      <h2 class="logo">Portfolio</h2>
-      <button class="hamburger" id="hamburgerBtn">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#tools">Tools</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </nav>
-
-  <section class="section" id="about">
-    <h2>About Me</h2>
-    <p>I am a dedicated Software Development student with a solid foundation in Object-Oriented Programming (OOP), front-end web development, and cloud fundamentals. I specialize in building responsive digital experiences using HTML, CSS, and JavaScript, while actively expanding into backend development and cloud architecture.</p>
-    <p>In addition to software engineering, I have formal training in Cloud Infrastructure, focusing on Amazon Web Services (AWS)—including compute, storage, networking, and security principles. I continually work to improve my skills through hands-on development and applying industry best practices.</p>
-  </section>
-
-  <section class="section" id="skills">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div class="skill-card"><p>HTML5, CSS3, JavaScript</p></div>
-      <div class="skill-card"><p>Python & C# (OOP)</p></div>
-      <div class="skill-card"><p>Responsive Web Design</p></div>
-      <div class="skill-card"><p>Version Control (Git/GitHub)</p></div>
-      <div class="skill-card"><p>AWS Core: EC2, S3, Lambda, Beanstalk</p></div>
-      <div class="skill-card"><p>AWS Infra: IAM, VPC, CloudWatch, Route 53, RDS</p></div>
-      <div class="skill-card"><p>Node.js & PostgreSQL</p></div>
-    </div>
-  </section>
-
-  <!-- TOOLS SECTION -->
-  <section class="section" id="tools">
-    <h2>Tools</h2>
-
-    <div class="tools">
-      <div class="tool-card">
-        <p>VS Code</p>
-        <button class="learn-btn" data-tool="VS Code">Learn More</button>
-      </div>
-
-      <div class="tool-card">
-        <p>.NET / C#</p>
-        <button class="learn-btn" data-tool=".NET / C#">Learn More</button>
-      </div>
-
-      <div class="tool-card">
-        <p>GitHub</p>
-        <button class="learn-btn" data-tool="GitHub">Learn More</button>
-      </div>
-
-      <div class="tool-card">
-        <p>AWS Console</p>
-        <button class="learn-btn" data-tool="AWS Console">Learn More</button>
-      </div>
-
-      <div class="tool-card">
-        <p>Node.js</p>
-        <button class="learn-btn" data-tool="Node.js">Learn More</button>
-      </div>
-
-      <div class="tool-card">
-        <p>pg Admin</p>
-        <button class="learn-btn" data-tool="pg Admin">Learn More</button>
-      </div>
-    </div>
-
-
-  </section>
-
-  <!-- Single Modal -->
-  <div class="modal" id="toolModal">
-    <div class="modal-content">
-      <button class="close-btn">&times;</button>
-      <h3 id="modalTitle"></h3>
-      <p id="modalDesc"></p>
+<main class="wrap">
+  <div class="hero">
+    <h1 data-for="developer" class="on">I build web apps that work on every screen.</h1>
+    <h1 data-for="annotation">I label data accurately, at scale.</h1>
+    <p class="lead on" data-for="developer">Web developer who builds responsive front ends and REST APIs with JavaScript, Node.js, Express, PostgreSQL and MongoDB, plus AWS cloud training. Live projects you can open right now.</p>
+    <p class="lead" data-for="annotation">Video and audio annotation, captioning and transcription, with 90%+ accuracy on large datasets.</p>
+    <div class="acts">
+      <a class="btn pri" href="mailto:otuakpan05@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/otuekong-akpan-88294b38a" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/otuekongakpan" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 
-<section class="section" id="projects">
-    <h2>Projects</h2>
+  <div class="tick on" data-for="developer" aria-hidden="true"><div class="tick-track"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>PostgreSQL</span><span>MongoDB</span><span>Python</span><span>AWS</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>PostgreSQL</span><span>MongoDB</span><span>Python</span><span>AWS</span></div></div>
+  <div class="tick" data-for="annotation" aria-hidden="true"><div class="tick-track"><span>Video annotation</span><span>Audio annotation</span><span>Captioning</span><span>Transcription</span><span>90%+ accuracy</span><span>Video annotation</span><span>Audio annotation</span><span>Captioning</span><span>Transcription</span><span>90%+ accuracy</span></div></div>
 
-    <!-- Web Development Projects -->
-    <h3 style="text-align:left; margin-bottom:16px; color:var(--text-main); font-size:1.1rem;">Web Development</h3>
-    <div class="projects">
-      <!-- Chamber Website -->
-      <div class="project-card">
-        <img src="images/chamber-preview.png" alt="Chamber Website Preview" class="project-img">
-        <h3>Chamber Website</h3>
-        <p>A responsive website built for the Chamber project, demonstrating layout, design, and user interaction.</p>
-        <button onclick="window.open('https://otuekongakpan.github.io/wdd231/chamber/index.html', '_blank')">View Project</button>
-      </div>
-
-      <!-- Restaurant Website -->
-      <div class="project-card">
-        <img src="images/restaurant-review.jpeg" alt="Restaurant Website Preview" class="project-img">
-        <h3>Restaurant Website</h3>
-        <p>A responsive website built for the Restaurant project, demonstrating layout, design, and user interaction.</p>
-        <button onclick="window.open('https://otuekongakpan.github.io/wdd231/final/index.html', '_blank')">View Project</button>
-      </div>
-
-      <!-- AeroPulse Aviation Dashboard -->
-      <div class="project-card">
-        <img src="images/aeropulse-preview.png" alt="AeroPulse Aviation Dashboard Preview" class="project-img">
-        <h3>AeroPulse Dashboard</h3>
-        <p>An aviation intelligence SPA combining real-time flight telemetry, weather forecasts, packing lists, and risk scoring.</p>
-        <div style="display: flex; gap: 8px; margin-top: auto;">
-          <button onclick="window.open('https://aeropulse-xrm0.onrender.com/', '_blank')">Live App</button>
-          <button onclick="window.open('https://github.com/otuekongakpan/final-project/blob/master/src/index.html', '_blank')">GitHub</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Python Projects -->
-    <h3 style="text-align:left; margin:40px 0 16px; color:var(--text-main); font-size:1.1rem;">Python</h3>
-    <div class="projects">
-      <div class="project-card">
-        <img src="images/python.jpg" alt="Python Project Preview" class="project-img">
-        <h3>Weather Retrieval System</h3>
-        <p>Fetches real-time weather using external REST APIs in Python.</p>
-        <button onclick="window.open('https://github.com/otuekongakpan/cse111/tree/master/w06', '_blank')">View Code</button>
-      </div>
+  <section data-for="developer" class="on" aria-labelledby="d1">
+    <h2 id="d1">What you get in 30 seconds</h2>
+    <div class="scan">
+      <div><h3>Working, live projects</h3><p>A flight dashboard, two websites and a documented API, all deployed and clickable.</p></div>
+      <div><h3>Builds REST APIs</h3><p>CRUD endpoints in Node.js and Express with validation, error handling and Swagger docs, on MongoDB or PostgreSQL.</p></div>
+      <div><h3>Cloud-aware</h3><p>Formal AWS training: EC2, S3, Lambda, IAM, VPC, RDS and more.</p></div>
     </div>
   </section>
 
-  <section class="section" id="contact">
-    <h2>Contact</h2>
-    <p>Email: otuakpan05@gmail.com</p>
-    <button onclick="window.location.href='mailto:otuakpan05@gmail.com'">Say Hi</button>
+  <section data-for="developer" class="on" aria-labelledby="d2">
+    <h2 id="d2">Projects</h2>
+    <article class="proj"><img src="images/aeropulse-preview.jpg" alt="AeroPulse dashboard" loading="lazy">
+      <div><h3>AeroPulse Dashboard</h3><p>Aviation single-page app combining live flight data, weather forecasts, packing lists and a travel risk score.</p><ul class="tags"><li>Vite</li><li>JavaScript</li><li>Flight API</li><li>Weather API</li></ul></div>
+      <div class="links"><a href="https://aeropulse-xrm0.onrender.com/" target="_blank" rel="noopener">Live app</a><a href="https://github.com/otuekongakpan/final-project/blob/master/src/index.html" target="_blank" rel="noopener">Code</a></div></article>
+    <!-- Screenshots: drop api-preview.png and service-network.png into images/, then swap each .ph div for an <img src="images/FILE" alt="..." loading="lazy"> -->
+    <article class="proj"><div class="ph" role="img" aria-label="Books and Authors REST API">API</div>
+      <div><h3>Books &amp; Authors REST API</h3><p>A full CRUD RESTful API with input validation, error handling and interactive OpenAPI/Swagger documentation.</p><ul class="tags"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>OpenAPI/Swagger</li></ul></div>
+      <div class="links"><a href="https://cse341-books-yst9.onrender.com/api-docs/" target="_blank" rel="noopener">API docs</a><a href="https://github.com/otuekongakpan/cse341-books/tree/main/src" target="_blank" rel="noopener">Code</a></div></article>
+    <article class="proj"><div class="ph" role="img" aria-label="Service Network Platform">SNP</div>
+      <div><h3>Service Network Platform</h3><p>A database-driven MVC web application with role-based views, form validation and relational data modeling.</p><ul class="tags"><li>Node.js</li><li>Express</li><li>EJS</li><li>PostgreSQL</li></ul></div>
+      <div class="links"><a href="https://github.com/otuekongakpan/cse340-course-repo" target="_blank" rel="noopener">Code</a></div></article>
+    <article class="proj"><img src="images/chamber-preview.jpg" alt="Chamber of commerce website" loading="lazy">
+      <div><h3>Chamber Website</h3><p>Responsive chamber of commerce site with a clear layout and interactive pages.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+      <div class="links"><a href="https://otuekongakpan.github.io/wdd231/chamber/index.html" target="_blank" rel="noopener">Live site</a></div></article>
+    <article class="proj"><img src="images/restaurant-preview.jpg" alt="Golden Leaf restaurant website" loading="lazy">
+      <div><h3>Restaurant Website</h3><p>Responsive site for the Golden Leaf restaurant.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+      <div class="links"><a href="https://otuekongakpan.github.io/wdd231/final/index.html" target="_blank" rel="noopener">Live site</a></div></article>
+    <article class="proj"><img src="images/python.jpg" alt="Python code" loading="lazy">
+      <div><h3>Weather Retrieval System</h3><p>Python program that fetches real-time weather from external REST APIs.</p><ul class="tags"><li>Python</li><li>REST APIs</li></ul></div>
+      <div class="links"><a href="https://github.com/otuekongakpan/cse111/tree/master/w06" target="_blank" rel="noopener">Code</a></div></article>
   </section>
 
-  <footer>
-    <p>© 2026 Otuekong Akpan. All Rights Reserved.</p>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/otuekong-akpan-88294b38a" target="_blank">
-        <img src="images/linkedin.svg" alt="LinkedIn" class="social-icon">
-      </a>
-      <a href="https://github.com/otuekongakpan" target="_blank">
-        <img src="images/github.svg" alt="GitHub" class="social-icon">
-      </a>
-    </div>
-  </footer>
+  <section data-for="developer" class="on" aria-labelledby="d3">
+    <h2 id="d3">Skills</h2>
+    <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>C# (OOP)</li><li>Node.js</li><li>Express</li><li>REST API design</li><li>OpenAPI/Swagger</li><li>PostgreSQL</li><li>MongoDB</li><li>EJS and MVC</li><li>Git and GitHub</li><li>AWS: EC2, S3, Lambda, Beanstalk</li><li>AWS: IAM, VPC, CloudWatch, Route 53, RDS</li><li>Domain setup</li></ul>
+  </section>
 
-  <script src="scripts/script.js"></script>
-  <script src="scripts/tools_modal.js"></script>
+  <section data-for="annotation" aria-labelledby="a1">
+    <h2 id="a1">What I do</h2>
+    <div class="grid">
+      <div class="card"><h3>Video annotation</h3><p>Labelling video data for training and review.</p></div>
+      <div class="card"><h3>Audio annotation and captioning</h3><p>Tagging and captioning audio clearly and consistently.</p></div>
+      <div class="card"><h3>Transcription</h3><p>Turning speech into accurate, clean text.</p></div>
+    </div>
+  </section>
+
+  <section data-for="annotation" aria-labelledby="a2">
+    <h2 id="a2">Why teams can rely on me</h2>
+    <div class="scan">
+      <div><h3>90%+ accuracy</h3><p>Maintained when labelling large datasets.</p></div>
+      <div><h3>Technical background</h3><p>I code in Python and JavaScript, so tools, formats and scripts don’t slow me down.</p></div>
+      <div><h3>Ready to start</h3><p>Open to annotation roles now. Email me and I can share more detail.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact"><div class="wrap"><div class="box">
+  <h2>Let’s talk about your role.</h2>
+  <div class="acts"><a class="btn pri" href="mailto:otuakpan05@gmail.com">otuakpan05@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/otuekong-akpan-88294b38a" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></div></footer>
+
+<script src="scripts/script.js"></script>
 </body>
 </html>
